@@ -13,7 +13,7 @@ import { Booking } from "@/components/pro/Booking";
 import { Footer } from "@/components/pro/Footer";
 import { StickyPlayer } from "@/components/pro/StickyPlayer";
 
-// DJ Cosmic Drift — professional DJ site (round 4).
+// ERIC CAPIZ — professional DJ site (round 4).
 // Prior themes' components (components/sections/*, components/chrome/*,
 // components/brutal/*, components/y2k/*, old app routes) remain in the repo as
 // dead code — nothing on this page imports them. push_files cannot delete files.
@@ -21,10 +21,6 @@ import { StickyPlayer } from "@/components/pro/StickyPlayer";
 export default function Home() {
   return (
     <AudioProvider>
-      {/* Bottom padding reserves clearance for the fixed StickyPlayer
-          (measured at runtime via --player-clearance) so the bar can never
-          cover interactive content, at any viewport width. */}
-      <div style={{ paddingBottom: "var(--player-clearance, 6rem)" }}>
       <Nav />
       <main>
         <Hero />
@@ -44,7 +40,6 @@ export default function Home() {
           <Booking />
       </main>
       <Footer />
-      </div>
       <StickyPlayer />
     </AudioProvider>
   );
